@@ -37,15 +37,15 @@ React • HTML5 • CSS3 • Modern JS (ES6+) • Next
 
 ### ⚙️ Backend
 
-Node.js • Express.js • REST APIs • Authentication & Authorization
+Node.js • Express.js • REST APIs • Authentication & Authorization • CI/CD Pipelines
 
 ### 🗄 Databases
 
-MongoDB • MySQL • Mongoose
+MongoDB • MySQL • Mongoose • Redis
 
 ### ☁️ Real-Time & Cloud
 
-Socket.io • Firebase • WebSockets • WEBRTC
+Socket.io • WebSockets • WEBRTC
 
 ### 🤖 AI / GenAI
 
